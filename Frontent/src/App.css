@@ -1,0 +1,227 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Estilos globales */
+body {
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* Estilos del dashboard */
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+/* Estilos de la barra de navegación */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* Estilos de las tarjetas */
+.card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Estilos de los botones */
+.btn {
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.btn-primary {
+  background-color: #1976d2;
+  border-color: #1976d2;
+}
+
+.btn-primary:hover {
+  background-color: #1565c0;
+  border-color: #1565c0;
+}
+
+/* Estilos de las tablas */
+.table {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.table thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #e9ecef;
+  font-weight: 600;
+}
+
+/* Estilos de los formularios */
+.form-control {
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.form-control:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 0.2rem rgba(25,118,210,0.25);
+}
+
+/* Estilos de los títulos */
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Estilos de los contenedores de contenido */
+.container-fluid {
+  padding: 2rem;
+}
+
+/* Estilos para los componentes de Material-UI */
+.MuiPaper-root {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05) !important;
+}
+
+.MuiCard-root {
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+/* Estilos para los chips y badges */
+.MuiChip-root {
+  font-weight: 500;
+}
+
+/* Estilos para los mensajes de alerta */
+.alert {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Estilos para los modales */
+.modal-content {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+/* Estilos para los selectores */
+.MuiSelect-select {
+  background-color: white !important;
+}
+
+/* Estilos para los inputs de fecha */
+.MuiInputBase-root {
+  background-color: white !important;
+}
+
+/* Estilos para los tooltips */
+.MuiTooltip-tooltip {
+  background-color: rgba(0,0,0,0.8) !important;
+  font-size: 0.875rem !important;
+  padding: 8px 12px !important;
+}
+
+/* Estilos para los iconos */
+.icon-button {
+  color: #666;
+  transition: color 0.2s ease;
+}
+
+.icon-button:hover {
+  color: #1976d2;
+}
+
+/* Estilos para las páginas de login y registro */
+.login-container {
+  background-color: #f5f7fa;
+}
+
+.login-form {
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+/* Estilos para los mensajes de error y éxito */
+.error-message {
+  color: #d32f2f;
+  background-color: #ffebee;
+  border-radius: 4px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  color: #2e7d32;
+  background-color: #e8f5e9;
+  border-radius: 4px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
